@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+/* 未來如果你需要自訂顏色、字體或斷點，可以直接寫在下方的 @theme 區塊中 */
+@theme {
+    /* 例如： --color-primary: #3b82f6; */
+}
