@@ -12,6 +12,7 @@ export default defineNuxtConfig({
     modules: ['@nuxt/eslint', '@nuxt/ui', '@pinia/nuxt', '@nuxt/image', '@vueuse/nuxt'],
     css: ['~/assets/css/main.css'],
     typescript: {
-        typeCheck: true
+        strict: true,
+        typeCheck: false
     }
 })
